@@ -185,7 +185,7 @@ and pivot tables are not carried in either direction.
 ### Slide division (md2pptx)
 
 Slides break on a heading at the slide level or a horizontal rule (`---`), the
-same rule the Axe Markdown slide viewer uses — so one `.md` both presents in the
+same rule the Axe Markdown slide viewer uses, so one `.md` both presents in the
 browser and exports to PowerPoint here.
 
 ## License
